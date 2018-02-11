@@ -61,3 +61,4 @@ Using the word count file we can make the following observations about the data
 
 5. Use a natural language parser on the Locale field to extract the very precise location info contained there
 
+6. Look for incorrectly corrected data. For example "holand" is currently detected as a misspelling of Poland.
