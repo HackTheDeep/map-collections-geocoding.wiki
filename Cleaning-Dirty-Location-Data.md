@@ -34,6 +34,18 @@ Both files and their corresponding _unique files are available in the [dirty_loc
 
 Using the word count file we can make the following observations about the data
 
+**Total row of data:** 74255
 
+**Total data present:**
+* Country 72084 (97%)
+* Department / Province / State 65626 (88%)
+* Continent  (68%)
+* County 48872 (66%)
+* Specific Locale 27940 (38%)
+* City/Town/Hamlet 0 (0%)
+* Ocean 0 (0%)
+
+**Total VALID Country data:** 22101 (30%)
+**Valid Country data within 1 edit distance:** 63991 (83%)
 
 ### 7. Next steps
