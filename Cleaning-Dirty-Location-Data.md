@@ -26,7 +26,7 @@ Since we only had 2 good dictionaries, and the sample data had no values in the 
 * If it is not found:
   * Add it to a list of misspelled countries
   * See if you can force it to match a value in the dictionary editing a single character (an edit distance of 1).
-  * If that works, add it to another list of "off by one" values
+  * If that works, add it to another list of "off by one" values along with the match it found
 
 Both files and their corresponding _unique files are available in the [dirty_locations](https://github.com/HackTheDeep/map-collections-geocoding/tree/master/Locations/dirty_locations) folder.
 
@@ -46,6 +46,18 @@ Using the word count file we can make the following observations about the data
 * Ocean 0 (0%)
 
 **Total VALID Country data:** 22101 (30%)
+
 **Valid Country data within 1 edit distance:** 63991 (83%)
 
 ### 7. Next steps
+
+1. Repeat this process for the remaining location fields. Perhaps use the city dictionary against the locale or county field, or use the much larger "all countries" dataset from GeoNames which actually contains EVERY location they track, not just countries. 
+
+2. Modify the spellcheck script to attempt an edit distance of 2. The script already supports this, but one line has been commented out to disable it because running it would not complete within the hours of this hackathon.
+
+3. Update the country dictionary to contain historically accurate data (Burma, USSR, etc).
+
+4. This same approach can be used to clean/validate taxonomy fields given the necessary dictionary files can be created.
+
+5. Use a natural language parser on the Locale field to extract the very precise location info contained there
+
