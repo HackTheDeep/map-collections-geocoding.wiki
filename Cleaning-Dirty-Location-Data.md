@@ -47,7 +47,7 @@ Using the word count file we can make the following observations about the data
 
 **Total VALID Country data:** 22101 (30%)
 
-**Valid Country data within 1 edit distance:** 63991 (83%)
+**Valid Country data within 1 edit distance:** 63991 (83%) <-- THAT'S A BIG IMPROVEMENT!
 
 ### 7. Next steps
 
